@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Captured Memories - Happy Birthday Julia! 📸</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="photobooth-page">
+    <div class="container photobooth-container">
+        <div class="content photobooth-content">
+            <button class="back-btn" onclick="window.location.href='gift.html'">← Back to Gifts</button>
+            <h1 class="photobooth-title">Captured Memories 📸</h1>
+            <div class="photobooth-grid" id="photoGrid">
+                <!-- Photos will be loaded dynamically -->
+            </div>
+        </div>
+    </div>
+    
+    <!-- Modal for enlarged photo -->
+    <div class="photo-modal" id="photoModal" onclick="closeModal()">
+        <span class="modal-close" onclick="closeModal()">&times;</span>
+        <img class="modal-photo" id="modalPhoto" src="" alt="Enlarged memory">
+    </div>
+    
+    <script src="picture.js"></script>
+</body>
+</html>
+
